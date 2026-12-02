@@ -39,18 +39,15 @@ a:hover { color: var(--blue-dark); }
 .about { padding-block: 81px 85px; }
 .identity { text-align: center; }
 .avatar {
-  display: grid;
-  place-items: center;
+  display: block;
   width: min(218px, 100%);
+  height: auto;
   aspect-ratio: 1;
+  object-fit: cover;
+  object-position: 50% 21%;
   margin-inline: auto;
   border: 1px solid #dbe7f4;
   border-radius: 50%;
-  background: #e9f1fb;
-  color: #245887;
-  font: 500 3.35rem/1 var(--heading);
-  letter-spacing: -.07em;
-  padding-right: .07em;
 }
 .identity h1 { margin-top: 15px; font: 500 2rem/1.18 var(--heading); letter-spacing: -.025em; }
 .role { margin-top: 5px; color: var(--muted); }
@@ -104,7 +101,7 @@ h3 { font: 600 1.2rem/1.32 var(--heading); letter-spacing: -.012em; }
   .section { padding-block: 43px; }
   .section-grid { grid-template-columns: minmax(0, 1fr); gap: 23px; }
   .about .section-grid { gap: 30px; }
-  .avatar { width: 146px; font-size: 2.45rem; }
+  .avatar { width: 146px; }
   .section-title { text-align: center; }
   .contact-email { text-align: center; }
 }
